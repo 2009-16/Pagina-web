@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Paletería David</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <div class="portada-container">
+                <img src="portada.jpg" alt="Paletería David" class="portada-img">
+                <button class="btn-enter-overlay" onclick="entrarALaApp()">INGRESAR AL SISTEMA</button>
+            </div>
+            <h1>🍦 Paletería David</h1>
+            <p>Sabores que despiertan el alma</p>
+        </div>
+    </div>
+
+    <header>
+        <button class="btn-back" onclick="volverAPortada()">🏠 Inicio</button>
+        <h1 class="title-header">Paletería David</h1>
+        <div id="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></div>
+    </header>
+
+    <main id="paleta-container"></main>
+
+    <div id="shopping-cart" class="cart-hidden">
+        <div class="cart-header">
+            <h2>Pedido</h2>
+            <button onclick="toggleCart()">❌</button>
+        </div>
+        <div id="cart-items-list"></div>
+        <div class="cart-footer">
+            <h3>Total: $<span id="cart-total">0.00</span></h3>
+            <button class="btn-pay" onclick="finalizarCompra()">GENERAR TICKET</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
